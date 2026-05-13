@@ -1,0 +1,6 @@
+{
+	"nodes":[
+		{"id":"7826323dc5d28b67","x":-500,"y":-240,"width":860,"height":420,"type":"text","text":"# kubectl get pods --field-selector=status.phase!=Running\n\n\n![[Pasted image 20240725181246.png]]"}
+	],
+	"edges":[]
+}
